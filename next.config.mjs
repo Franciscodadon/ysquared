@@ -1,8 +1,8 @@
 /** @type {import('next').NextConfig} */
 
-// GitHub Pages project site is served under /<repo>. When you later attach a
-// custom domain (served at root), set GHP_BASE_PATH="" (or remove basePath).
-const basePath = process.env.GHP_BASE_PATH ?? "/ysquared";
+// The custom domain ysquare.org serves this site at the root.
+// Set GHP_BASE_PATH only when building for a repository subdirectory.
+const basePath = process.env.GHP_BASE_PATH ?? "";
 
 const nextConfig = {
   reactStrictMode: true,
